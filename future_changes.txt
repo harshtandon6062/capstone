@@ -1,0 +1,12 @@
+- add repeat n times option to mix
+- add cancel to go back to previous state ie. select action to select source, select destination to select action 
+- make action the first option to select, then souce then dest, - and try to integrate dynamic gestures somewhere is possible
+- gesture for redo and renable after emergency stop
+- accuracy of gesture detection (possibly ml based static gestures)
+- improve movement of arm during pour
+- blue glove - fine tune the landmarker to make it color independent
+
+
+queries:
+can new static gestures be added just by geometry?
+will emergency stop using keyboard work with blocking function for robot motion? 
