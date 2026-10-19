@@ -1,6 +1,9 @@
 # Runtime dependencies. Versions are the ones this was developed and
 # measured against, not lower bounds.
 numpy==2.4.3
+# mediapipe needs opencv-contrib-python and pyniryo needs opencv-python.
+# Both install into the same cv2/ folder, so keep them on the same version.
+opencv-contrib-python==4.13.0.92
 opencv-python==4.13.0.92
 mediapipe==0.10.33
 tensorflow_cpu==2.21.0
