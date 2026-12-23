@@ -64,6 +64,9 @@ pip install -r requirements.txt
 `requirements.txt` pins the versions this was developed and measured against.
 `pyniryo` is only needed to drive a physical arm — the simulation runs without it.
 
+On Windows, `pybullet` has no prebuilt wheel and is compiled during install, so
+install Microsoft C++ Build Tools ("Desktop development with C++") first.
+
 ### Run
 
 ```bash
