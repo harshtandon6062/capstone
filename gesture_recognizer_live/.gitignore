@@ -1,0 +1,10 @@
+# Ignore everything by default
+*
+# But do not ignore these!
+!*.ipynb
+
+# Optional: do not ignore .gitignore itself
+!.gitignore
+
+!requirements.txt
+!README.md
